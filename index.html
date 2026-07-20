@@ -19,11 +19,25 @@
       <button>Get Space Images</button>
     </div>
 
+    <!-- LEVELUP 2: Random "Did You Know?" space fact shown on page load -->
+    <div class="fact-banner">
+      <span class="fact-label">💡 Did You Know?</span>
+      <span id="factText"></span>
+    </div>
+
     <div id="gallery" class="gallery">
       <div class="placeholder">
         <div class="placeholder-icon">🔭</div>
         <p>Select a date range and click "Get Space Images" to explore the cosmos!</p>
       </div>
+    </div>
+  </div>
+
+  <!-- Modal window: hidden until a gallery item is clicked -->
+  <div id="modal" class="modal">
+    <div class="modal-content">
+      <span id="modalClose" class="modal-close">&times;</span>
+      <div id="modalBody" class="modal-body"></div>
     </div>
   </div>
 
